@@ -30,6 +30,7 @@ jobs:
         working-directory: pivo-tracker-app
         run: |
           npm install
+          npx expo install expo-asset
           npx expo install --fix
           npx expo prebuild --platform android --non-interactive
 
